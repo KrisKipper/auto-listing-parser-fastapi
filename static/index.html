@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Million Miles Cars</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <div class="container">
+        <p class="label">Million Miles</p>
+        <h1>Премиальный подбор автомобилей</h1>
+        <p class="subtitle">
+          Каталог автомобилей с ежедневным автообновлением данных.
+        </p>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="toolbar">
+        <div id="meta" class="meta">Загрузка данных...</div>
+        <button id="refreshBtn" class="btn">Обновить сейчас</button>
+      </section>
+
+      <section id="grid" class="grid" aria-live="polite"></section>
+    </main>
+
+    <template id="cardTpl">
+      <article class="card">
+        <img class="photo" alt="Фото авто" loading="lazy" />
+        <div class="card-body">
+          <h2 class="title"></h2>
+          <dl class="specs">
+            <div><dt>Год</dt><dd class="year"></dd></div>
+            <div><dt>Пробег</dt><dd class="mileage"></dd></div>
+            <div><dt>Цена</dt><dd class="price"></dd></div>
+          </dl>
+          <a class="btn btn-link" target="_blank" rel="noopener">Подробнее</a>
+        </div>
+      </article>
+    </template>
+
+    <script src="/static/main.js" defer></script>
+  </body>
+</html>

@@ -1,0 +1,60 @@
+{
+  "updated_at": "2026-04-02T11:14:45.065813+00:00",
+  "count": 6,
+  "cars": [
+    {
+      "brand": "Mercedes-Benz",
+      "model": "S-Class",
+      "year": "2021",
+      "mileage": "42,000 km",
+      "price": "$88,000",
+      "photo": "https://images.unsplash.com/photo-1553440569-bcc63803a83d?auto=format&fit=crop&w=1200&q=80",
+      "source_url": "https://www.encar.com/dc/dc_carsearchlist.do?carType=kor"
+    },
+    {
+      "brand": "BMW",
+      "model": "X5",
+      "year": "2020",
+      "mileage": "57,300 km",
+      "price": "$54,500",
+      "photo": "https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=1200&q=80",
+      "source_url": "https://www.encar.com/dc/dc_carsearchlist.do?carType=kor"
+    },
+    {
+      "brand": "Porsche",
+      "model": "Cayenne",
+      "year": "2019",
+      "mileage": "63,100 km",
+      "price": "$61,900",
+      "photo": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=80",
+      "source_url": "https://www.encar.com/dc/dc_carsearchlist.do?carType=kor"
+    },
+    {
+      "brand": "Lexus",
+      "model": "RX 350",
+      "year": "2022",
+      "mileage": "24,900 km",
+      "price": "$52,000",
+      "photo": "https://images.unsplash.com/photo-1494976388531-d1058494cdd8?auto=format&fit=crop&w=1200&q=80",
+      "source_url": "https://www.encar.com/dc/dc_carsearchlist.do?carType=kor"
+    },
+    {
+      "brand": "Audi",
+      "model": "A7",
+      "year": "2021",
+      "mileage": "38,200 km",
+      "price": "$49,700",
+      "photo": "https://images.unsplash.com/photo-1549924231-f129b911e442?auto=format&fit=crop&w=1200&q=80",
+      "source_url": "https://www.encar.com/dc/dc_carsearchlist.do?carType=kor"
+    },
+    {
+      "brand": "Land Rover",
+      "model": "Range Rover Sport",
+      "year": "2020",
+      "mileage": "51,600 km",
+      "price": "$73,400",
+      "photo": "https://images.unsplash.com/photo-1617814076668-8df43cc97cf8?auto=format&fit=crop&w=1200&q=80",
+      "source_url": "https://www.encar.com/dc/dc_carsearchlist.do?carType=kor"
+    }
+  ]
+}
